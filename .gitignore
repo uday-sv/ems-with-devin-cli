@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .pat
+mcp_config.local.json
